@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "starsigns",
+  "version": "${version}",
+  "name": "Star Signs",
+  "description": "Every player is bound to one of 12 star signs, each with an active ability (keybind), passives and a reroll item. Built for SMP servers.",
+  "authors": ["Star Signs"],
+  "license": "MIT",
+  "icon": "assets/starsigns/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.starsigns.StarSignsMod"],
+    "client": ["com.starsigns.client.StarSignsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
